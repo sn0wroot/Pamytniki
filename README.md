@@ -16,7 +16,7 @@
 HTML · CSS · JavaScript
 
 ### Демо
-https://ikrut0nardo.github.io/Pamytniki/
+https://sn0wroot.github.io/Pamytniki/
 
 ---
 
